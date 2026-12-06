@@ -48,7 +48,7 @@ For more than a decade I've worked with food, hospitality, beauty and culture br
   <img src="assets/card-luva-baby.png" alt="Luva baby — brand and landing page" width="49%">
 </p>
 <p>
-  <img src="assets/card-studio-booking.png" alt="STUDIO booking app — class booking and payments web app for Catherine Kinast's yoga studio" width="49%">
+  <a href="https://github.com/CristinaVergara/studio-booking-app"><img src="assets/card-studio-booking.png" alt="STUDIO booking app — class booking and payments web app for Catherine Kinast's yoga studio" width="49%"></a>
   <img src="assets/card-collector-app.png" alt="Coin collector app — case study: UX/UI redesign of an app I designed for a client" width="49%">
 </p>
 <p>
