@@ -48,11 +48,14 @@ For more than a decade I've worked with food, hospitality, beauty and culture br
   <img src="assets/card-luva-baby.png" alt="Luva baby — brand and landing page" width="49%">
 </p>
 <p>
+  <img src="assets/card-studio-booking.png" alt="STUDIO booking app — class booking and payments web app for Catherine Kinast's yoga studio" width="49%">
   <img src="assets/card-collector-app.png" alt="Coin collector app — case study: UX/UI redesign of an app I designed for a client" width="49%">
-  <img src="assets/card-mamma-mia.png" alt="Pizzería Mamma Mía — React web app" width="49%">
 </p>
 <p>
+  <img src="assets/card-mamma-mia.png" alt="Pizzería Mamma Mía — React web app" width="49%">
   <img src="assets/card-currency.png" alt="Currency converter — web app" width="49%">
+</p>
+<p>
   <img src="assets/card-portfolio.png" alt="cristinavergarav.com — portfolio, coming soon" width="49%">
 </p>
 
