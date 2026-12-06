@@ -44,7 +44,7 @@ For more than a decade I've worked with food, hospitality, beauty and culture br
   <img src="assets/card-studio-karun.png" alt="Studio Karün — website" width="49%">
 </p>
 <p>
-  <img src="assets/card-mandarina.png" alt="Jardín Infantil Mandarina — website" width="49%">
+  <a href="https://github.com/CristinaVergara/mandarina-web"><img src="assets/card-mandarina.png" alt="Espacio Infantil Mandarina — website" width="49%"></a>
   <img src="assets/card-luva-baby.png" alt="Luva baby — brand and landing page" width="49%">
 </p>
 <p>
